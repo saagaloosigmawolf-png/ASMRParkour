@@ -1,0 +1,21 @@
+{
+  "name": "ASMRParkour",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "Modules": {
+        "$className": "Folder",
+        "$path": "src/shared/Modules"
+      }
+    },
+    "StarterCharacterScripts": {
+      "$className": "StarterCharacterScripts",
+      "$path": "src/client/Controllers"
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$path": "src/server/Services"
+    }
+  }
+}
